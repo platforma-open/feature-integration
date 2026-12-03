@@ -11,7 +11,7 @@ packages:
   - workflow
 
 catalog:
-  "@milaboratories/helpers": 1.14.5
+  "@milaboratories/helpers": 1.14.7
   "@milaboratories/strings": 0.1.2
   "@milaboratories/graph-maker": 1.10.3
   "@milaboratories/ts-builder": 1.7.2
@@ -19,9 +19,9 @@ catalog:
   typescript: ~5.9.3
   "@platforma-sdk/workflow-tengo": 6.17.1
   "@platforma-sdk/block-tools": 2.17.7
-  "@platforma-sdk/model": 1.86.0
-  "@platforma-sdk/ui-vue": 1.86.0
-  "@platforma-sdk/test": 1.86.2
+  "@platforma-sdk/model": 1.96.1
+  "@platforma-sdk/ui-vue": 1.96.1
+  "@platforma-sdk/test": 1.96.3
   "@platforma-sdk/tengo-builder": 4.1.13
   "@platforma-sdk/package-builder": 3.16.1
   "@platforma-sdk/blocks-deps-updater": 2.2.0
@@ -35,7 +35,7 @@ catalog:
 
   "shx": 0.4.0
   "@changesets/cli": 2.29.8
-  vue: 3.5.24
+  vue: 3.5.44
   "csv-parse": ^6.1.0
   "ag-grid-enterprise": &ag-grid ~34.1.2
   "ag-grid-vue3": *ag-grid
